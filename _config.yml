@@ -10,10 +10,10 @@ locale                   : "en-US"
 title                    : "Xutao Wang"
 title_separator          : "-"
 name                     : &name "Xutao Wang"
-description              : &description "Ph.D. candidate at Boston University"
-url                      : https://xutao-wang.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Xutao Wang, Ph.D. — Research Scientist at Rutgers New Jersey Medical School working on biomedical AI, statistical learning, and single-cell and spatial omics."
+url                      : https://xutao-wang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "SONGDONGYUAN1994/SONGDONGYUAN1994.github.io"
+repository               : "xutao-wang/xutao-wang.github.io"
 teaser                   :  "UCLA_organization.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Xutao Wang"
   avatar           : "profile.jpg"
-  bio              : "Ph.D. candidate in Biostatistics at Boston University"
-  location         : "Boston, Massachusetts, USA"
+  bio              : "Research Scientist at Rutgers New Jersey Medical School"
+  location         : "Newark, New Jersey, USA"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=Dongyuan%20Song"
   googlescholar    : https://scholar.google.com/citations?user=d0_GM9EAAAAJ&hl=en
-  email            : "xutaow@bu.edu"
+  email            : "xutao.wang16@gmail.com"
   researchgate     :  
   uri              :
   bitbucket        :
@@ -132,6 +132,7 @@ exclude:
   - CHANGELOG
   - Capfile
   - Gemfile
+  - files/CV_XutaoWang_comprehensive.tex
   - Gruntfile.js
   - LICENSE
   - README

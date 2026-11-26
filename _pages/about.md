@@ -1,18 +1,19 @@
 ---
 permalink: /
 title: "About me"
-excerpt: "About me"
+excerpt: "Research Scientist at Rutgers New Jersey Medical School working on biomedical AI, statistical learning, and single-cell and spatial omics."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am Xutao Wang, a Ph.D. candidate in [Biostatistics](https://www.bu.edu/sph/about/departments/biostatistics/) at Boston University, where I am fortunate to be mentored by [Dr. W. Evan Johnson](https://phri.njms.rutgers.edu/faculty-and-research/faculty/evan-johnson/) from the Department of Medicine at New Jersey Medical School and [Dr. Prasad Patil](https://www.bu.edu/sph/profile/prasad-patil/) from the Department of Biostatistics at Boston University. Prior to this, I obtained my M.S. degree in [Computational Biology](https://www.hsph.harvard.edu/sm-computational-biology/) from Harvard T.H. Chan School of Public Health, under the guidance of [Dr. Giovanni Parmigiani](https://www.hsph.harvard.edu/giovanni-parmigiani/). I earned my B.S. degree, majoring in Statistics and Molecular Biology, from the University of Toronto, Canada.
+{% include base_path %}
 
-My research focuses on developing and applying computational methodologies in transcriptomic
-data, especially in studying genomic biomarkers for tuberculosis diagnostics and combining models trained in heterogeneous data. Major research topics include:
-- Infectious disease diagnostics
-- Biomarker analysis
-- Domain generalization
-- Breast cancer research
+I am a **Research Scientist at Rutgers University–New Jersey Medical School** in Newark, NJ. I develop AI agents and statistical methods for biomedical data analysis.
+
+My current projects include [EpiAgent](https://epiagent.org/), de-identification of protected health information, and AI-assisted dental imaging quality assessment. My research also spans single-cell and spatial omics, foundation model evaluation, and generalizable tuberculosis biomarkers.
+
+See my [CV]({{ base_path }}/files/CV_XutaoWang.pdf) for details.
+
+See my [publications]({{ base_path }}/publications/) and [software]({{ base_path }}/softwares/) for more about my work.
